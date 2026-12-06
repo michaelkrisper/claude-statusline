@@ -53,7 +53,7 @@ jobs:
           - os: ubuntu-latest
             asset: statusline-x86_64-linux-musl
             musl: true
-          - os: ubuntu-24.04-arm
+          - os: ubuntu-26.04-arm
             asset: statusline-aarch64-linux-musl
             musl: true
           - os: macos-latest
